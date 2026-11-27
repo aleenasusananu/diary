@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(250, 130, 150);
+    text-align: center;
+}
+.first-page {
+    background-color: rgb(243, 253, 147);
+    padding: 50px;
+    margin: 100px;
+    border: 60px solid rgb(152, 191, 67);
+    border-radius: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    color:rgb(179, 67, 11);
+}
