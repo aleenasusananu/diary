@@ -52,7 +52,7 @@ I first made a base stucture using HTML for my homepage and diary page, then I u
 
 ##LIVE DEMO
 
-hhi
+https://aleenasusananu.github.io/diary/
 
 
 ##SCREENSHOTS
