@@ -2,15 +2,29 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My diary</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<div class="first-page">
 <body>
+    <div class="first-page">
+        <div class="inner-box">
+            <div id="password-popup" class="popup hidden">
+                <h2>Diary locked!</h2>
+                <p>Enter your password to continue</p>
+                <input type="password" id="password-input" placeholder="Enter password">
+                <input type="checkbox" id="show-password">
+                <label for="show-password">Show password</label>
+            <button id="unlock-button">Unlock</button>
+            <button id="cancel-button">Cancel</button>
+            <p id="error-message"></p>
+            </div>
     <h1>My Diary</h1>
     <p>unload your thoughts</p>
     <button id="open-diary">
         open me
     </button>
+    </div>
 </div>
     <script src="script.js"></script>
 

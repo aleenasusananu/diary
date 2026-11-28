@@ -1,13 +1,133 @@
 body {
-    background-color: rgb(250, 130, 150);
+    background-color: rgb(80, 88, 199);
     text-align: center;
 }
 .first-page {
-    background-color: rgb(243, 253, 147);
-    padding: 50px;
+    padding: 60px;
     margin: 100px;
-    border: 60px solid rgb(152, 191, 67);
+    background-color:  rgb(115, 142, 248);
     border-radius: 50px;
+    overflow: hidden;
     font-family: 'Courier New', Courier, monospace;
-    color:rgb(179, 67, 11);
+    color:#4d3671;
+}
+
+.inner-box {
+    border-radius: 30px;
+    background-color: rgb(220, 225, 248);
+    padding: 100px;
+}
+
+#open-diary {
+    background-color: #1f0a4f;
+    color:white;
+    border-radius: 15px;
+    padding: 15px 100px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 15px;
+    
+}
+
+.diary-body {
+    background-color: rgb(148, 141, 248);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color:#3a2260;
+    padding:30px;
+}
+
+.diary-page {
+    background-color:rgb(220, 225, 248);
+    margin: 40px 100px;
+    padding: 50px;
+    border-radius: 30px;
+}
+.diary-page h1 {
+    font-size: 35px;
+    margin-bottom: 50px;
+    background-color:rgb(220, 225, 248);
+    padding: 10px;
+    display: inline-block;
+    line-height: 45px;
+
+}
+
+.diary-page label {
+    display:block;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+.diary-page input,
+.diary-page select{
+    padding:12px;
+    border: 2px solid rgb(78, 78, 172);
+    border-radius: 12px;
+    font-family:'Courier New', Courier, monospace;
+    color:#4d3671;
+    background-color: white;
+}
+
+#entry-text {
+    width:90%;
+    height: 400px;
+    padding: 7px 15px 15px;
+    background-position:0 0;
+    margin-top: 20px;
+    border: 2px solid lavender;
+    border-radius: 15px;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 30px;
+    resize:vertical;
+
+background-image: repeating-linear-gradient(
+    white 0px,
+    white 29px,
+    rgb(180,190,235) 30px
+);
+}
+
+.popup {
+    background-color: rgb(220, 225, 248);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 20px;
+    border: 3px solid #4d3671;
+}
+
+.hidden{
+    display: none;
+}
+
+#password-input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #4d3671;
+    font-family: 'Courier New', Courier, monospace;
+}
+#unlock-button,
+#cancel-button{
+    padding:12px 25px;
+    margin: 10px;
+    border-radius:10px;
+    background-color: #4d3671
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+}
+
+#error-message {
+    color: red;
+}
+
+#show-password {
+    width:18px;
+    height:18px;
+    cursor: pointer;
+    accent-color: #4d3671;
+    vertical-align: middle;
+}
+label[for="show-password"] {
+    display: inline;
+    cursor:pointer;
 }
